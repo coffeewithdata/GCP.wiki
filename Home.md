@@ -34,3 +34,16 @@ each folder will have multiple projects.
 Each project will have  multiple  resources 
 
  
+## VPC ( Virtual private  Cloud  )
+
+Google Cloud VPC is global, scalable, and flexible. It provides networking for Compute Engine VM, GKE containers, and the App Engine environment.
+
+Computer Engine :
+
+Its like EC2 in AWS.
+
+
+Compute Engine is a computing and hosting service that lets you create and run virtual machines on Google infrastructure. Compute Engine offers scale, performance, and value that lets you easily launch large compute clusters on Google's infrastructure.
+
+
+
