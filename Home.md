@@ -1,7 +1,11 @@
 Welcome to the GCP wiki!
 
 
+ Cheatsheet GCP 
 
+https://googlecloudcheatsheet.withgoogle.com/ 
+
+Google cloud account setup : https://www.youtube.com/watch?v=G5w1rsFe-qA 
 
 GCP have 
 * 24 Regions
@@ -63,6 +67,18 @@ The following table summarizes the primary storage classes offered by Cloud Stor
 ![image](https://user-images.githubusercontent.com/37906918/154798608-9ec11907-73ae-417a-847e-4174f4f28a43.png)
 
 
+
+## Databases in GCP
+
+* BigSQL   It  support mysql,postgresql and SQL server
+* Bigtable No SQL DB like HBase
+* Firestore : MongoDB like document store 
+* Memory store  like Redis
+
+
+
+### Big Query 
+Cloud data warehouse 
 
 
 ## Dataproc 
