@@ -45,11 +45,25 @@ Its like EC2 in AWS.
 
 Compute Engine is a computing and hosting service that lets you create and run virtual machines on Google infrastructure. Compute Engine offers scale, performance, and value that lets you easily launch large compute clusters on Google's infrastructure.
 
-## Dataproc 
-It is a managed Apache Spark and Apache Hadoop service that lets you take advantage of open source data tools for batch processing, querying, streaming, and machine learning. Dataproc automation helps you create clusters quickly, manage them easily, and save money by turning clusters off when you don't need them. With less time and money spent on administration, you can focus on your jobs and your data.
 
 
 * E Type for General purpose 
 * M type for Memory optimised
-* N TYpe 
+* N TYpe for General purpose
 * C TYpe for Compute optimised
+
+
+## Cloud storage ( Like S3)
+
+Object storage for companies of all sizes. Secure, durable, and with low latency. Store any amount of data. Retrieve it as often as you'd like.
+
+Available storage classes
+The following table summarizes the primary storage classes offered by Cloud Storage. See class descriptions for a complete discussion.
+
+![image](https://user-images.githubusercontent.com/37906918/154798608-9ec11907-73ae-417a-847e-4174f4f28a43.png)
+
+
+
+
+## Dataproc 
+It is a managed Apache Spark and Apache Hadoop service that lets you take advantage of open source data tools for batch processing, querying, streaming, and machine learning. Dataproc automation helps you create clusters quickly, manage them easily, and save money by turning clusters off when you don't need them. With less time and money spent on administration, you can focus on your jobs and your data.
