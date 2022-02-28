@@ -7,6 +7,8 @@ https://googlecloudcheatsheet.withgoogle.com/
 
 Google cloud account setup : https://www.youtube.com/watch?v=G5w1rsFe-qA 
 
+https://github.com/sathishvj/awesome-gcp-certifications  
+
 GCP have 
 * 24 Regions
 * 73 Zone
