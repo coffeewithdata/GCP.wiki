@@ -85,3 +85,15 @@ Cloud data warehouse
 
 ## Dataproc 
 It is a managed Apache Spark and Apache Hadoop service that lets you take advantage of open source data tools for batch processing, querying, streaming, and machine learning. Dataproc automation helps you create clusters quickly, manage them easily, and save money by turning clusters off when you don't need them. With less time and money spent on administration, you can focus on your jobs and your data.
+
+
+
+## Load Balancer 
+
+It distribute the workload to multiple  server 
+
+Load balancer will have "health checks", its like Namenode Heartbeat check to server machine 
+
+
+
+
